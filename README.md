@@ -1,7 +1,7 @@
 # Pizza-Sales-Financial-Analysis
 
 ## Project Overview
-In this project, I utilized Microsoft SQL and Excel to financially analyze restaurant sales. This features a interactive dashboard, revenue analysis, pricing sensitivity modeling, and recommendations for the business.
+In this project I utilized Microsoft SQL and Excel to financially analyze restaurant sales. This features a interactive dashboard, revenue analysis, pricing sensitivity modeling, and recommendations for the business.
 
 ## Tools Used
 
